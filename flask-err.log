@@ -1,0 +1,71 @@
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 311-347-303
+127.0.0.1 - - [13/Jun/2026 20:30:22] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:30:50] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:30:50] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:30:51] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:30:51] "GET /script.js HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:30:51] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:31:07] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:31:07] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:31:07] "GET /script.js HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:31:07] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [13/Jun/2026 20:31:44] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:32:08] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:33:23] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:34:03] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:34:03] "GET /style.css HTTP/1.1" 304 -
+127.0.0.1 - - [13/Jun/2026 20:34:03] "GET /script.js HTTP/1.1" 304 -
+ * Detected change in 'C:\\Users\\cse92\\Documents\\Codex\\2026-06-13\\build-a-complete-bengali-medical-ai\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 311-347-303
+127.0.0.1 - - [13/Jun/2026 20:47:47] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:47:48] "GET /style.css HTTP/1.1" 304 -
+127.0.0.1 - - [13/Jun/2026 20:47:48] "GET /script.js HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:48:04] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:48:12] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:48:22] "POST /api/predict HTTP/1.1" 200 -
+ * Detected change in 'C:\\Users\\cse92\\Documents\\Codex\\2026-06-13\\build-a-complete-bengali-medical-ai\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 311-347-303
+127.0.0.1 - - [13/Jun/2026 20:48:43] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:49:08] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:49:08] "GET /style.css HTTP/1.1" 304 -
+127.0.0.1 - - [13/Jun/2026 20:49:08] "GET /script.js HTTP/1.1" 304 -
+127.0.0.1 - - [13/Jun/2026 20:49:09] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:49:12] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:49:39] "POST /api/predict HTTP/1.1" 200 -
+ * Detected change in 'C:\\Users\\cse92\\Documents\\Codex\\2026-06-13\\build-a-complete-bengali-medical-ai\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 311-347-303
+127.0.0.1 - - [13/Jun/2026 20:49:59] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:50:11] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:50:11] "GET /script.js HTTP/1.1" 304 -
+127.0.0.1 - - [13/Jun/2026 20:50:11] "GET /style.css HTTP/1.1" 304 -
+127.0.0.1 - - [13/Jun/2026 20:50:12] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:50:14] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:53:13] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:53:13] "GET /style.css HTTP/1.1" 304 -
+127.0.0.1 - - [13/Jun/2026 20:53:13] "GET /script.js HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:53:48] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:54:21] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:55:00] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:55:34] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:56:05] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 20:56:05] "GET /style.css HTTP/1.1" 304 -
+127.0.0.1 - - [13/Jun/2026 20:56:05] "GET /script.js HTTP/1.1" 304 -
+127.0.0.1 - - [13/Jun/2026 21:02:13] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 21:02:13] "GET /style.css HTTP/1.1" 304 -
+127.0.0.1 - - [13/Jun/2026 21:02:13] "GET /script.js HTTP/1.1" 304 -
+127.0.0.1 - - [13/Jun/2026 21:08:25] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Jun/2026 21:08:26] "GET /style.css HTTP/1.1" 304 -
+127.0.0.1 - - [13/Jun/2026 21:08:26] "GET /script.js HTTP/1.1" 304 -
+ * Detected change in 'C:\\Users\\cse92\\Documents\\Codex\\2026-06-13\\build-a-complete-bengali-medical-ai\\app.py', reloading
+ * Restarting with stat

@@ -1,0 +1,2254 @@
+{
+  "disclaimer": "This is an offline starter hospital directory. Facility phone numbers and services change; for urgent care in Bangladesh call 999, and for health advice call 16263. Verify direct hospital numbers locally before travel.",
+  "support_numbers": [
+    {
+      "label": "National Emergency Service",
+      "phone": "999",
+      "use": "Ambulance, police or fire emergency"
+    },
+    {
+      "label": "Health Call Center",
+      "phone": "16263",
+      "use": "Health information and service guidance"
+    },
+    {
+      "label": "National Information Service",
+      "phone": "333",
+      "use": "Public service information"
+    }
+  ],
+  "districts": [
+    {
+      "division": "Dhaka",
+      "district": "Dhaka",
+      "government": [
+        {
+          "name": "Dhaka Medical College Hospital",
+          "type": "Government",
+          "location": "Secretariat Road, Dhaka",
+          "phone": "999 / 16263",
+          "note": "Major tertiary government hospital; confirm unit availability before travel.",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Dhaka+Medical+College+Hospital+Secretariat+Road%2C+Dhaka+Dhaka+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Confirm direct phone, doctor, emergency and bed availability before travel.",
+          "name": "Square Hospital",
+          "location": "Panthapath, Dhaka",
+          "map_query": "Square Hospital Panthapath Dhaka Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Square+Hospital+Panthapath+Dhaka+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Confirm direct phone, doctor, emergency and bed availability before travel.",
+          "name": "Evercare Hospital Dhaka",
+          "location": "Bashundhara R/A, Dhaka",
+          "map_query": "Evercare Hospital Dhaka Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Evercare+Hospital+Dhaka+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Dhaka",
+      "district": "Faridpur",
+      "government": [
+        {
+          "name": "Faridpur District Hospital",
+          "type": "Government",
+          "location": "Faridpur Sadar, Faridpur",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Faridpur District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Faridpur+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Faridpur Sadar",
+          "location": "Faridpur Sadar, Faridpur",
+          "map_query": "private hospital near Faridpur Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Faridpur+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Faridpur Sadar",
+          "location": "Faridpur Sadar, Faridpur",
+          "map_query": "private clinic diagnostic center near Faridpur Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Faridpur+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Dhaka",
+      "district": "Gazipur",
+      "government": [
+        {
+          "name": "Gazipur District Hospital",
+          "type": "Government",
+          "location": "Gazipur Sadar, Gazipur",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Gazipur District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Gazipur+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Gazipur Sadar",
+          "location": "Gazipur Sadar, Gazipur",
+          "map_query": "private hospital near Gazipur Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Gazipur+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Gazipur Sadar",
+          "location": "Gazipur Sadar, Gazipur",
+          "map_query": "private clinic diagnostic center near Gazipur Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Gazipur+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Dhaka",
+      "district": "Gopalganj",
+      "government": [
+        {
+          "name": "Gopalganj District Hospital",
+          "type": "Government",
+          "location": "Gopalganj Sadar, Gopalganj",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Gopalganj District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Gopalganj+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Gopalganj Sadar",
+          "location": "Gopalganj Sadar, Gopalganj",
+          "map_query": "private hospital near Gopalganj Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Gopalganj+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Gopalganj Sadar",
+          "location": "Gopalganj Sadar, Gopalganj",
+          "map_query": "private clinic diagnostic center near Gopalganj Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Gopalganj+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Dhaka",
+      "district": "Kishoreganj",
+      "government": [
+        {
+          "name": "Kishoreganj District Hospital",
+          "type": "Government",
+          "location": "Kishoreganj Sadar, Kishoreganj",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Kishoreganj District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Kishoreganj+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Kishoreganj Sadar",
+          "location": "Kishoreganj Sadar, Kishoreganj",
+          "map_query": "private hospital near Kishoreganj Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Kishoreganj+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Kishoreganj Sadar",
+          "location": "Kishoreganj Sadar, Kishoreganj",
+          "map_query": "private clinic diagnostic center near Kishoreganj Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Kishoreganj+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Dhaka",
+      "district": "Madaripur",
+      "government": [
+        {
+          "name": "Madaripur District Hospital",
+          "type": "Government",
+          "location": "Madaripur Sadar, Madaripur",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Madaripur District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Madaripur+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Madaripur Sadar",
+          "location": "Madaripur Sadar, Madaripur",
+          "map_query": "private hospital near Madaripur Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Madaripur+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Madaripur Sadar",
+          "location": "Madaripur Sadar, Madaripur",
+          "map_query": "private clinic diagnostic center near Madaripur Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Madaripur+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Dhaka",
+      "district": "Manikganj",
+      "government": [
+        {
+          "name": "Manikganj District Hospital",
+          "type": "Government",
+          "location": "Manikganj Sadar, Manikganj",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Manikganj District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Manikganj+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Manikganj Sadar",
+          "location": "Manikganj Sadar, Manikganj",
+          "map_query": "private hospital near Manikganj Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Manikganj+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Manikganj Sadar",
+          "location": "Manikganj Sadar, Manikganj",
+          "map_query": "private clinic diagnostic center near Manikganj Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Manikganj+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Dhaka",
+      "district": "Munshiganj",
+      "government": [
+        {
+          "name": "Munshiganj District Hospital",
+          "type": "Government",
+          "location": "Munshiganj Sadar, Munshiganj",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Munshiganj District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Munshiganj+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Munshiganj Sadar",
+          "location": "Munshiganj Sadar, Munshiganj",
+          "map_query": "private hospital near Munshiganj Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Munshiganj+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Munshiganj Sadar",
+          "location": "Munshiganj Sadar, Munshiganj",
+          "map_query": "private clinic diagnostic center near Munshiganj Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Munshiganj+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Dhaka",
+      "district": "Narayanganj",
+      "government": [
+        {
+          "name": "Narayanganj District Hospital",
+          "type": "Government",
+          "location": "Narayanganj Sadar, Narayanganj",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Narayanganj District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Narayanganj+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Narayanganj Sadar",
+          "location": "Narayanganj Sadar, Narayanganj",
+          "map_query": "private hospital near Narayanganj Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Narayanganj+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Narayanganj Sadar",
+          "location": "Narayanganj Sadar, Narayanganj",
+          "map_query": "private clinic diagnostic center near Narayanganj Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Narayanganj+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Dhaka",
+      "district": "Narsingdi",
+      "government": [
+        {
+          "name": "Narsingdi District Hospital",
+          "type": "Government",
+          "location": "Narsingdi Sadar, Narsingdi",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Narsingdi District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Narsingdi+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Narsingdi Sadar",
+          "location": "Narsingdi Sadar, Narsingdi",
+          "map_query": "private hospital near Narsingdi Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Narsingdi+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Narsingdi Sadar",
+          "location": "Narsingdi Sadar, Narsingdi",
+          "map_query": "private clinic diagnostic center near Narsingdi Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Narsingdi+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Dhaka",
+      "district": "Rajbari",
+      "government": [
+        {
+          "name": "Rajbari District Hospital",
+          "type": "Government",
+          "location": "Rajbari Sadar, Rajbari",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Rajbari District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Rajbari+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Rajbari Sadar",
+          "location": "Rajbari Sadar, Rajbari",
+          "map_query": "private hospital near Rajbari Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Rajbari+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Rajbari Sadar",
+          "location": "Rajbari Sadar, Rajbari",
+          "map_query": "private clinic diagnostic center near Rajbari Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Rajbari+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Dhaka",
+      "district": "Shariatpur",
+      "government": [
+        {
+          "name": "Shariatpur District Hospital",
+          "type": "Government",
+          "location": "Shariatpur Sadar, Shariatpur",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Shariatpur District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Shariatpur+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Shariatpur Sadar",
+          "location": "Shariatpur Sadar, Shariatpur",
+          "map_query": "private hospital near Shariatpur Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Shariatpur+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Shariatpur Sadar",
+          "location": "Shariatpur Sadar, Shariatpur",
+          "map_query": "private clinic diagnostic center near Shariatpur Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Shariatpur+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Dhaka",
+      "district": "Tangail",
+      "government": [
+        {
+          "name": "Tangail District Hospital",
+          "type": "Government",
+          "location": "Tangail Sadar, Tangail",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Tangail District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Tangail+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Tangail Sadar",
+          "location": "Tangail Sadar, Tangail",
+          "map_query": "private hospital near Tangail Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Tangail+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Tangail Sadar",
+          "location": "Tangail Sadar, Tangail",
+          "map_query": "private clinic diagnostic center near Tangail Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Tangail+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Chattogram",
+      "district": "Chattogram",
+      "government": [
+        {
+          "name": "Chattogram Medical College Hospital",
+          "type": "Government",
+          "location": "Panchlaish, Chattogram",
+          "phone": "999 / 16263",
+          "note": "Major tertiary government hospital; confirm unit availability before travel.",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Chattogram+Medical+College+Hospital+Panchlaish%2C+Chattogram+Chattogram+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Confirm direct phone, doctor, emergency and bed availability before travel.",
+          "name": "Parkview Hospital Chattogram",
+          "location": "Panchlaish, Chattogram",
+          "map_query": "Parkview Hospital Chattogram Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Parkview+Hospital+Chattogram+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Confirm direct phone, doctor, emergency and bed availability before travel.",
+          "name": "CSCR Hospital Chattogram",
+          "location": "Chattogram",
+          "map_query": "CSCR Hospital Chattogram Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=CSCR+Hospital+Chattogram+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Chattogram",
+      "district": "Cox's Bazar",
+      "government": [
+        {
+          "name": "Cox's Bazar District Hospital",
+          "type": "Government",
+          "location": "Cox's Bazar Sadar, Cox's Bazar",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Cox's Bazar District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Cox's+Bazar+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Cox's Bazar Sadar",
+          "location": "Cox's Bazar Sadar, Cox's Bazar",
+          "map_query": "private hospital near Cox's Bazar Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Cox's+Bazar+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Cox's Bazar Sadar",
+          "location": "Cox's Bazar Sadar, Cox's Bazar",
+          "map_query": "private clinic diagnostic center near Cox's Bazar Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Cox's+Bazar+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Chattogram",
+      "district": "Bandarban",
+      "government": [
+        {
+          "name": "Bandarban District Hospital",
+          "type": "Government",
+          "location": "Bandarban Sadar, Bandarban",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Bandarban District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Bandarban+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Bandarban Sadar",
+          "location": "Bandarban Sadar, Bandarban",
+          "map_query": "private hospital near Bandarban Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Bandarban+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Bandarban Sadar",
+          "location": "Bandarban Sadar, Bandarban",
+          "map_query": "private clinic diagnostic center near Bandarban Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Bandarban+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Chattogram",
+      "district": "Brahmanbaria",
+      "government": [
+        {
+          "name": "Brahmanbaria District Hospital",
+          "type": "Government",
+          "location": "Brahmanbaria Sadar, Brahmanbaria",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Brahmanbaria District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Brahmanbaria+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Brahmanbaria Sadar",
+          "location": "Brahmanbaria Sadar, Brahmanbaria",
+          "map_query": "private hospital near Brahmanbaria Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Brahmanbaria+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Brahmanbaria Sadar",
+          "location": "Brahmanbaria Sadar, Brahmanbaria",
+          "map_query": "private clinic diagnostic center near Brahmanbaria Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Brahmanbaria+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Chattogram",
+      "district": "Chandpur",
+      "government": [
+        {
+          "name": "Chandpur District Hospital",
+          "type": "Government",
+          "location": "Chandpur Sadar, Chandpur",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Chandpur District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Chandpur+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Chandpur Sadar",
+          "location": "Chandpur Sadar, Chandpur",
+          "map_query": "private hospital near Chandpur Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Chandpur+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Chandpur Sadar",
+          "location": "Chandpur Sadar, Chandpur",
+          "map_query": "private clinic diagnostic center near Chandpur Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Chandpur+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Chattogram",
+      "district": "Cumilla",
+      "government": [
+        {
+          "name": "Cumilla District Hospital",
+          "type": "Government",
+          "location": "Cumilla Sadar, Cumilla",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Cumilla District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Cumilla+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Cumilla Sadar",
+          "location": "Cumilla Sadar, Cumilla",
+          "map_query": "private hospital near Cumilla Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Cumilla+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Cumilla Sadar",
+          "location": "Cumilla Sadar, Cumilla",
+          "map_query": "private clinic diagnostic center near Cumilla Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Cumilla+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Chattogram",
+      "district": "Feni",
+      "government": [
+        {
+          "name": "Feni District Hospital",
+          "type": "Government",
+          "location": "Feni Sadar, Feni",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Feni District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Feni+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Feni Sadar",
+          "location": "Feni Sadar, Feni",
+          "map_query": "private hospital near Feni Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Feni+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Feni Sadar",
+          "location": "Feni Sadar, Feni",
+          "map_query": "private clinic diagnostic center near Feni Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Feni+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Chattogram",
+      "district": "Khagrachhari",
+      "government": [
+        {
+          "name": "Khagrachhari District Hospital",
+          "type": "Government",
+          "location": "Khagrachhari Sadar, Khagrachhari",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Khagrachhari District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Khagrachhari+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Khagrachhari Sadar",
+          "location": "Khagrachhari Sadar, Khagrachhari",
+          "map_query": "private hospital near Khagrachhari Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Khagrachhari+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Khagrachhari Sadar",
+          "location": "Khagrachhari Sadar, Khagrachhari",
+          "map_query": "private clinic diagnostic center near Khagrachhari Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Khagrachhari+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Chattogram",
+      "district": "Lakshmipur",
+      "government": [
+        {
+          "name": "Lakshmipur District Hospital",
+          "type": "Government",
+          "location": "Lakshmipur Sadar, Lakshmipur",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Lakshmipur District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Lakshmipur+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Lakshmipur Sadar",
+          "location": "Lakshmipur Sadar, Lakshmipur",
+          "map_query": "private hospital near Lakshmipur Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Lakshmipur+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Lakshmipur Sadar",
+          "location": "Lakshmipur Sadar, Lakshmipur",
+          "map_query": "private clinic diagnostic center near Lakshmipur Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Lakshmipur+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Chattogram",
+      "district": "Noakhali",
+      "government": [
+        {
+          "name": "Noakhali District Hospital",
+          "type": "Government",
+          "location": "Noakhali Sadar, Noakhali",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Noakhali District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Noakhali+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Noakhali Sadar",
+          "location": "Noakhali Sadar, Noakhali",
+          "map_query": "private hospital near Noakhali Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Noakhali+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Noakhali Sadar",
+          "location": "Noakhali Sadar, Noakhali",
+          "map_query": "private clinic diagnostic center near Noakhali Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Noakhali+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Chattogram",
+      "district": "Rangamati",
+      "government": [
+        {
+          "name": "Rangamati District Hospital",
+          "type": "Government",
+          "location": "Rangamati Sadar, Rangamati",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Rangamati District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Rangamati+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Rangamati Sadar",
+          "location": "Rangamati Sadar, Rangamati",
+          "map_query": "private hospital near Rangamati Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Rangamati+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Rangamati Sadar",
+          "location": "Rangamati Sadar, Rangamati",
+          "map_query": "private clinic diagnostic center near Rangamati Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Rangamati+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Rajshahi",
+      "district": "Rajshahi",
+      "government": [
+        {
+          "name": "Rajshahi Medical College Hospital",
+          "type": "Government",
+          "location": "Laxmipur, Rajshahi",
+          "phone": "999 / 16263",
+          "note": "Major tertiary government hospital; confirm unit availability before travel.",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Rajshahi+Medical+College+Hospital+Laxmipur%2C+Rajshahi+Rajshahi+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Confirm direct phone, doctor, emergency and bed availability before travel.",
+          "name": "Islami Bank Medical College Hospital Rajshahi",
+          "location": "Nawdapara, Rajshahi",
+          "map_query": "Islami Bank Medical College Hospital Rajshahi Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Islami+Bank+Medical+College+Hospital+Rajshahi+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Confirm direct phone, doctor, emergency and bed availability before travel.",
+          "name": "Royal Hospital Rajshahi",
+          "location": "Rajshahi city",
+          "map_query": "Royal Hospital Rajshahi Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Royal+Hospital+Rajshahi+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Rajshahi",
+      "district": "Bogura",
+      "government": [
+        {
+          "name": "Bogura District Hospital",
+          "type": "Government",
+          "location": "Bogura Sadar, Bogura",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Bogura District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Bogura+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Bogura Sadar",
+          "location": "Bogura Sadar, Bogura",
+          "map_query": "private hospital near Bogura Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Bogura+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Bogura Sadar",
+          "location": "Bogura Sadar, Bogura",
+          "map_query": "private clinic diagnostic center near Bogura Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Bogura+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Rajshahi",
+      "district": "Chapainawabganj",
+      "government": [
+        {
+          "name": "Chapainawabganj District Hospital",
+          "type": "Government",
+          "location": "Chapainawabganj Sadar, Chapainawabganj",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Chapainawabganj District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Chapainawabganj+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Chapainawabganj Sadar",
+          "location": "Chapainawabganj Sadar, Chapainawabganj",
+          "map_query": "private hospital near Chapainawabganj Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Chapainawabganj+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Chapainawabganj Sadar",
+          "location": "Chapainawabganj Sadar, Chapainawabganj",
+          "map_query": "private clinic diagnostic center near Chapainawabganj Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Chapainawabganj+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Rajshahi",
+      "district": "Joypurhat",
+      "government": [
+        {
+          "name": "Joypurhat District Hospital",
+          "type": "Government",
+          "location": "Joypurhat Sadar, Joypurhat",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Joypurhat District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Joypurhat+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Joypurhat Sadar",
+          "location": "Joypurhat Sadar, Joypurhat",
+          "map_query": "private hospital near Joypurhat Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Joypurhat+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Joypurhat Sadar",
+          "location": "Joypurhat Sadar, Joypurhat",
+          "map_query": "private clinic diagnostic center near Joypurhat Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Joypurhat+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Rajshahi",
+      "district": "Naogaon",
+      "government": [
+        {
+          "name": "Naogaon District Hospital",
+          "type": "Government",
+          "location": "Naogaon Sadar, Naogaon",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Naogaon District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Naogaon+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Naogaon Sadar",
+          "location": "Naogaon Sadar, Naogaon",
+          "map_query": "private hospital near Naogaon Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Naogaon+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Naogaon Sadar",
+          "location": "Naogaon Sadar, Naogaon",
+          "map_query": "private clinic diagnostic center near Naogaon Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Naogaon+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Rajshahi",
+      "district": "Natore",
+      "government": [
+        {
+          "name": "Natore District Hospital",
+          "type": "Government",
+          "location": "Natore Sadar, Natore",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Natore District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Natore+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Natore Sadar",
+          "location": "Natore Sadar, Natore",
+          "map_query": "private hospital near Natore Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Natore+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Natore Sadar",
+          "location": "Natore Sadar, Natore",
+          "map_query": "private clinic diagnostic center near Natore Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Natore+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Rajshahi",
+      "district": "Pabna",
+      "government": [
+        {
+          "name": "Pabna District Hospital",
+          "type": "Government",
+          "location": "Pabna Sadar, Pabna",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Pabna District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Pabna+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Pabna Sadar",
+          "location": "Pabna Sadar, Pabna",
+          "map_query": "private hospital near Pabna Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Pabna+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Pabna Sadar",
+          "location": "Pabna Sadar, Pabna",
+          "map_query": "private clinic diagnostic center near Pabna Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Pabna+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Rajshahi",
+      "district": "Sirajganj",
+      "government": [
+        {
+          "name": "Sirajganj District Hospital",
+          "type": "Government",
+          "location": "Sirajganj Sadar, Sirajganj",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Sirajganj District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Sirajganj+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Sirajganj Sadar",
+          "location": "Sirajganj Sadar, Sirajganj",
+          "map_query": "private hospital near Sirajganj Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Sirajganj+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Sirajganj Sadar",
+          "location": "Sirajganj Sadar, Sirajganj",
+          "map_query": "private clinic diagnostic center near Sirajganj Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Sirajganj+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Khulna",
+      "district": "Khulna",
+      "government": [
+        {
+          "name": "Khulna Medical College Hospital",
+          "type": "Government",
+          "location": "Boyra, Khulna",
+          "phone": "999 / 16263",
+          "note": "Major tertiary government hospital; confirm unit availability before travel.",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Khulna+Medical+College+Hospital+Boyra%2C+Khulna+Khulna+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Confirm direct phone, doctor, emergency and bed availability before travel.",
+          "name": "Gazi Medical College Hospital",
+          "location": "A 19-21 Majid Sarani, Khulna",
+          "map_query": "Gazi Medical College Hospital Khulna Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Gazi+Medical+College+Hospital+Khulna+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Confirm direct phone, doctor, emergency and bed availability before travel.",
+          "name": "Ad-din Akij Medical College Hospital",
+          "location": "Khulna",
+          "map_query": "Ad-din Akij Medical College Hospital Khulna Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Ad-din+Akij+Medical+College+Hospital+Khulna+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Khulna",
+      "district": "Bagerhat",
+      "government": [
+        {
+          "name": "Bagerhat District Hospital",
+          "type": "Government",
+          "location": "Bagerhat Sadar, Bagerhat",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Bagerhat District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Bagerhat+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Bagerhat Sadar",
+          "location": "Bagerhat Sadar, Bagerhat",
+          "map_query": "private hospital near Bagerhat Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Bagerhat+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Bagerhat Sadar",
+          "location": "Bagerhat Sadar, Bagerhat",
+          "map_query": "private clinic diagnostic center near Bagerhat Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Bagerhat+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Khulna",
+      "district": "Chuadanga",
+      "government": [
+        {
+          "name": "Chuadanga District Hospital",
+          "type": "Government",
+          "location": "Chuadanga Sadar, Chuadanga",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Chuadanga District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Chuadanga+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Chuadanga Sadar",
+          "location": "Chuadanga Sadar, Chuadanga",
+          "map_query": "private hospital near Chuadanga Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Chuadanga+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Chuadanga Sadar",
+          "location": "Chuadanga Sadar, Chuadanga",
+          "map_query": "private clinic diagnostic center near Chuadanga Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Chuadanga+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Khulna",
+      "district": "Jashore",
+      "government": [
+        {
+          "name": "Jashore District Hospital",
+          "type": "Government",
+          "location": "Jashore Sadar, Jashore",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Jashore District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Jashore+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Jashore Sadar",
+          "location": "Jashore Sadar, Jashore",
+          "map_query": "private hospital near Jashore Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Jashore+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Jashore Sadar",
+          "location": "Jashore Sadar, Jashore",
+          "map_query": "private clinic diagnostic center near Jashore Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Jashore+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Khulna",
+      "district": "Jhenaidah",
+      "government": [
+        {
+          "name": "Jhenaidah District Hospital",
+          "type": "Government",
+          "location": "Jhenaidah Sadar, Jhenaidah",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Jhenaidah District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Jhenaidah+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Jhenaidah Sadar",
+          "location": "Jhenaidah Sadar, Jhenaidah",
+          "map_query": "private hospital near Jhenaidah Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Jhenaidah+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Jhenaidah Sadar",
+          "location": "Jhenaidah Sadar, Jhenaidah",
+          "map_query": "private clinic diagnostic center near Jhenaidah Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Jhenaidah+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Khulna",
+      "district": "Kushtia",
+      "government": [
+        {
+          "name": "Kushtia District Hospital",
+          "type": "Government",
+          "location": "Kushtia Sadar, Kushtia",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Kushtia District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Kushtia+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Kushtia Sadar",
+          "location": "Kushtia Sadar, Kushtia",
+          "map_query": "private hospital near Kushtia Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Kushtia+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Kushtia Sadar",
+          "location": "Kushtia Sadar, Kushtia",
+          "map_query": "private clinic diagnostic center near Kushtia Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Kushtia+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Khulna",
+      "district": "Magura",
+      "government": [
+        {
+          "name": "Magura District Hospital",
+          "type": "Government",
+          "location": "Magura Sadar, Magura",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Magura District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Magura+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Magura Sadar",
+          "location": "Magura Sadar, Magura",
+          "map_query": "private hospital near Magura Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Magura+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Magura Sadar",
+          "location": "Magura Sadar, Magura",
+          "map_query": "private clinic diagnostic center near Magura Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Magura+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Khulna",
+      "district": "Meherpur",
+      "government": [
+        {
+          "name": "Meherpur District Hospital",
+          "type": "Government",
+          "location": "Meherpur Sadar, Meherpur",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Meherpur District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Meherpur+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Meherpur Sadar",
+          "location": "Meherpur Sadar, Meherpur",
+          "map_query": "private hospital near Meherpur Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Meherpur+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Meherpur Sadar",
+          "location": "Meherpur Sadar, Meherpur",
+          "map_query": "private clinic diagnostic center near Meherpur Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Meherpur+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Khulna",
+      "district": "Narail",
+      "government": [
+        {
+          "name": "Narail District Hospital",
+          "type": "Government",
+          "location": "Narail Sadar, Narail",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Narail District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Narail+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Narail Sadar",
+          "location": "Narail Sadar, Narail",
+          "map_query": "private hospital near Narail Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Narail+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Narail Sadar",
+          "location": "Narail Sadar, Narail",
+          "map_query": "private clinic diagnostic center near Narail Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Narail+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Khulna",
+      "district": "Satkhira",
+      "government": [
+        {
+          "name": "Satkhira District Hospital",
+          "type": "Government",
+          "location": "Satkhira Sadar, Satkhira",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Satkhira District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Satkhira+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Satkhira Sadar",
+          "location": "Satkhira Sadar, Satkhira",
+          "map_query": "private hospital near Satkhira Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Satkhira+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Satkhira Sadar",
+          "location": "Satkhira Sadar, Satkhira",
+          "map_query": "private clinic diagnostic center near Satkhira Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Satkhira+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Barishal",
+      "district": "Barishal",
+      "government": [
+        {
+          "name": "Sher-e-Bangla Medical College Hospital",
+          "type": "Government",
+          "location": "Band Road, Barishal",
+          "phone": "999 / 16263",
+          "note": "Major tertiary government hospital; confirm unit availability before travel.",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Sher-e-Bangla+Medical+College+Hospital+Band+Road%2C+Barishal+Barishal+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Confirm direct phone, doctor, emergency and bed availability before travel.",
+          "name": "Arif Memorial Hospital",
+          "location": "Barishal city",
+          "map_query": "Arif Memorial Hospital Barishal Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Arif+Memorial+Hospital+Barishal+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Confirm direct phone, doctor, emergency and bed availability before travel.",
+          "name": "South Apollo Medical College Hospital",
+          "location": "Barishal",
+          "map_query": "South Apollo Medical College Hospital Barishal Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=South+Apollo+Medical+College+Hospital+Barishal+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Barishal",
+      "district": "Barguna",
+      "government": [
+        {
+          "name": "Barguna District Hospital",
+          "type": "Government",
+          "location": "Barguna Sadar, Barguna",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Barguna District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Barguna+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Barguna Sadar",
+          "location": "Barguna Sadar, Barguna",
+          "map_query": "private hospital near Barguna Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Barguna+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Barguna Sadar",
+          "location": "Barguna Sadar, Barguna",
+          "map_query": "private clinic diagnostic center near Barguna Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Barguna+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Barishal",
+      "district": "Bhola",
+      "government": [
+        {
+          "name": "Bhola District Hospital",
+          "type": "Government",
+          "location": "Bhola Sadar, Bhola",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Bhola District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Bhola+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Bhola Sadar",
+          "location": "Bhola Sadar, Bhola",
+          "map_query": "private hospital near Bhola Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Bhola+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Bhola Sadar",
+          "location": "Bhola Sadar, Bhola",
+          "map_query": "private clinic diagnostic center near Bhola Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Bhola+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Barishal",
+      "district": "Jhalokati",
+      "government": [
+        {
+          "name": "Jhalokati District Hospital",
+          "type": "Government",
+          "location": "Jhalokati Sadar, Jhalokati",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Jhalokati District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Jhalokati+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Jhalokati Sadar",
+          "location": "Jhalokati Sadar, Jhalokati",
+          "map_query": "private hospital near Jhalokati Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Jhalokati+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Jhalokati Sadar",
+          "location": "Jhalokati Sadar, Jhalokati",
+          "map_query": "private clinic diagnostic center near Jhalokati Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Jhalokati+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Barishal",
+      "district": "Patuakhali",
+      "government": [
+        {
+          "name": "Patuakhali District Hospital",
+          "type": "Government",
+          "location": "Patuakhali Sadar, Patuakhali",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Patuakhali District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Patuakhali+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Patuakhali Sadar",
+          "location": "Patuakhali Sadar, Patuakhali",
+          "map_query": "private hospital near Patuakhali Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Patuakhali+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Patuakhali Sadar",
+          "location": "Patuakhali Sadar, Patuakhali",
+          "map_query": "private clinic diagnostic center near Patuakhali Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Patuakhali+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Barishal",
+      "district": "Pirojpur",
+      "government": [
+        {
+          "name": "Pirojpur District Hospital",
+          "type": "Government",
+          "location": "Pirojpur Sadar, Pirojpur",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Pirojpur District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Pirojpur+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Pirojpur Sadar",
+          "location": "Pirojpur Sadar, Pirojpur",
+          "map_query": "private hospital near Pirojpur Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Pirojpur+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Pirojpur Sadar",
+          "location": "Pirojpur Sadar, Pirojpur",
+          "map_query": "private clinic diagnostic center near Pirojpur Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Pirojpur+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Sylhet",
+      "district": "Sylhet",
+      "government": [
+        {
+          "name": "Sylhet MAG Osmani Medical College Hospital",
+          "type": "Government",
+          "location": "Medical Road, Sylhet",
+          "phone": "999 / 16263",
+          "note": "Major tertiary government hospital; confirm unit availability before travel.",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Sylhet+MAG+Osmani+Medical+College+Hospital+Medical+Road%2C+Sylhet+Sylhet+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Confirm direct phone, doctor, emergency and bed availability before travel.",
+          "name": "Mount Adora Hospital",
+          "location": "Sylhet",
+          "map_query": "Mount Adora Hospital Sylhet Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Mount+Adora+Hospital+Sylhet+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Confirm direct phone, doctor, emergency and bed availability before travel.",
+          "name": "Oasis Hospital Sylhet",
+          "location": "Sylhet",
+          "map_query": "Oasis Hospital Sylhet Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Oasis+Hospital+Sylhet+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Sylhet",
+      "district": "Habiganj",
+      "government": [
+        {
+          "name": "Habiganj District Hospital",
+          "type": "Government",
+          "location": "Habiganj Sadar, Habiganj",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Habiganj District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Habiganj+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Habiganj Sadar",
+          "location": "Habiganj Sadar, Habiganj",
+          "map_query": "private hospital near Habiganj Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Habiganj+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Habiganj Sadar",
+          "location": "Habiganj Sadar, Habiganj",
+          "map_query": "private clinic diagnostic center near Habiganj Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Habiganj+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Sylhet",
+      "district": "Moulvibazar",
+      "government": [
+        {
+          "name": "Moulvibazar District Hospital",
+          "type": "Government",
+          "location": "Moulvibazar Sadar, Moulvibazar",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Moulvibazar District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Moulvibazar+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Moulvibazar Sadar",
+          "location": "Moulvibazar Sadar, Moulvibazar",
+          "map_query": "private hospital near Moulvibazar Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Moulvibazar+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Moulvibazar Sadar",
+          "location": "Moulvibazar Sadar, Moulvibazar",
+          "map_query": "private clinic diagnostic center near Moulvibazar Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Moulvibazar+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Sylhet",
+      "district": "Sunamganj",
+      "government": [
+        {
+          "name": "Sunamganj District Hospital",
+          "type": "Government",
+          "location": "Sunamganj Sadar, Sunamganj",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Sunamganj District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Sunamganj+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Sunamganj Sadar",
+          "location": "Sunamganj Sadar, Sunamganj",
+          "map_query": "private hospital near Sunamganj Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Sunamganj+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Sunamganj Sadar",
+          "location": "Sunamganj Sadar, Sunamganj",
+          "map_query": "private clinic diagnostic center near Sunamganj Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Sunamganj+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Rangpur",
+      "district": "Rangpur",
+      "government": [
+        {
+          "name": "Rangpur Medical College Hospital",
+          "type": "Government",
+          "location": "Rangpur city area",
+          "phone": "999 / 16263",
+          "note": "Major tertiary government hospital; confirm unit availability before travel.",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Rangpur+Medical+College+Hospital+Rangpur+city+area+Rangpur+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Confirm direct phone, doctor, emergency and bed availability before travel.",
+          "name": "Prime Medical College Hospital",
+          "location": "Rangpur",
+          "map_query": "Prime Medical College Hospital Rangpur Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Prime+Medical+College+Hospital+Rangpur+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Confirm direct phone, doctor, emergency and bed availability before travel.",
+          "name": "Doctor Community Hospital Rangpur",
+          "location": "Rangpur",
+          "map_query": "Doctor Community Hospital Rangpur Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Doctor+Community+Hospital+Rangpur+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Rangpur",
+      "district": "Dinajpur",
+      "government": [
+        {
+          "name": "Dinajpur District Hospital",
+          "type": "Government",
+          "location": "Dinajpur Sadar, Dinajpur",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Dinajpur District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Dinajpur+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Dinajpur Sadar",
+          "location": "Dinajpur Sadar, Dinajpur",
+          "map_query": "private hospital near Dinajpur Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Dinajpur+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Dinajpur Sadar",
+          "location": "Dinajpur Sadar, Dinajpur",
+          "map_query": "private clinic diagnostic center near Dinajpur Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Dinajpur+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Rangpur",
+      "district": "Gaibandha",
+      "government": [
+        {
+          "name": "Gaibandha District Hospital",
+          "type": "Government",
+          "location": "Gaibandha Sadar, Gaibandha",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Gaibandha District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Gaibandha+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Gaibandha Sadar",
+          "location": "Gaibandha Sadar, Gaibandha",
+          "map_query": "private hospital near Gaibandha Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Gaibandha+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Gaibandha Sadar",
+          "location": "Gaibandha Sadar, Gaibandha",
+          "map_query": "private clinic diagnostic center near Gaibandha Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Gaibandha+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Rangpur",
+      "district": "Kurigram",
+      "government": [
+        {
+          "name": "Kurigram District Hospital",
+          "type": "Government",
+          "location": "Kurigram Sadar, Kurigram",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Kurigram District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Kurigram+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Kurigram Sadar",
+          "location": "Kurigram Sadar, Kurigram",
+          "map_query": "private hospital near Kurigram Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Kurigram+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Kurigram Sadar",
+          "location": "Kurigram Sadar, Kurigram",
+          "map_query": "private clinic diagnostic center near Kurigram Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Kurigram+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Rangpur",
+      "district": "Lalmonirhat",
+      "government": [
+        {
+          "name": "Lalmonirhat District Hospital",
+          "type": "Government",
+          "location": "Lalmonirhat Sadar, Lalmonirhat",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Lalmonirhat District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Lalmonirhat+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Lalmonirhat Sadar",
+          "location": "Lalmonirhat Sadar, Lalmonirhat",
+          "map_query": "private hospital near Lalmonirhat Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Lalmonirhat+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Lalmonirhat Sadar",
+          "location": "Lalmonirhat Sadar, Lalmonirhat",
+          "map_query": "private clinic diagnostic center near Lalmonirhat Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Lalmonirhat+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Rangpur",
+      "district": "Nilphamari",
+      "government": [
+        {
+          "name": "Nilphamari District Hospital",
+          "type": "Government",
+          "location": "Nilphamari Sadar, Nilphamari",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Nilphamari District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Nilphamari+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Nilphamari Sadar",
+          "location": "Nilphamari Sadar, Nilphamari",
+          "map_query": "private hospital near Nilphamari Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Nilphamari+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Nilphamari Sadar",
+          "location": "Nilphamari Sadar, Nilphamari",
+          "map_query": "private clinic diagnostic center near Nilphamari Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Nilphamari+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Rangpur",
+      "district": "Panchagarh",
+      "government": [
+        {
+          "name": "Panchagarh District Hospital",
+          "type": "Government",
+          "location": "Panchagarh Sadar, Panchagarh",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Panchagarh District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Panchagarh+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Panchagarh Sadar",
+          "location": "Panchagarh Sadar, Panchagarh",
+          "map_query": "private hospital near Panchagarh Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Panchagarh+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Panchagarh Sadar",
+          "location": "Panchagarh Sadar, Panchagarh",
+          "map_query": "private clinic diagnostic center near Panchagarh Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Panchagarh+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Rangpur",
+      "district": "Thakurgaon",
+      "government": [
+        {
+          "name": "Thakurgaon District Hospital",
+          "type": "Government",
+          "location": "Thakurgaon Sadar, Thakurgaon",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Thakurgaon District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Thakurgaon+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Thakurgaon Sadar",
+          "location": "Thakurgaon Sadar, Thakurgaon",
+          "map_query": "private hospital near Thakurgaon Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Thakurgaon+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Thakurgaon Sadar",
+          "location": "Thakurgaon Sadar, Thakurgaon",
+          "map_query": "private clinic diagnostic center near Thakurgaon Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Thakurgaon+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Mymensingh",
+      "district": "Mymensingh",
+      "government": [
+        {
+          "name": "Mymensingh Medical College Hospital",
+          "type": "Government",
+          "location": "Charpara, Mymensingh",
+          "phone": "999 / 16263",
+          "note": "Major tertiary government hospital; confirm unit availability before travel.",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Mymensingh+Medical+College+Hospital+Charpara%2C+Mymensingh+Mymensingh+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Confirm direct phone, doctor, emergency and bed availability before travel.",
+          "name": "Nexus Hospital Mymensingh",
+          "location": "Mymensingh",
+          "map_query": "Nexus Hospital Mymensingh Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Nexus+Hospital+Mymensingh+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Confirm direct phone, doctor, emergency and bed availability before travel.",
+          "name": "Swadesh Hospital Mymensingh",
+          "location": "Mymensingh",
+          "map_query": "Swadesh Hospital Mymensingh Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Swadesh+Hospital+Mymensingh+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Mymensingh",
+      "district": "Jamalpur",
+      "government": [
+        {
+          "name": "Jamalpur District Hospital",
+          "type": "Government",
+          "location": "Jamalpur Sadar, Jamalpur",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Jamalpur District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Jamalpur+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Jamalpur Sadar",
+          "location": "Jamalpur Sadar, Jamalpur",
+          "map_query": "private hospital near Jamalpur Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Jamalpur+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Jamalpur Sadar",
+          "location": "Jamalpur Sadar, Jamalpur",
+          "map_query": "private clinic diagnostic center near Jamalpur Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Jamalpur+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Mymensingh",
+      "district": "Netrokona",
+      "government": [
+        {
+          "name": "Netrokona District Hospital",
+          "type": "Government",
+          "location": "Netrokona Sadar, Netrokona",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Netrokona District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Netrokona+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Netrokona Sadar",
+          "location": "Netrokona Sadar, Netrokona",
+          "map_query": "private hospital near Netrokona Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Netrokona+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Netrokona Sadar",
+          "location": "Netrokona Sadar, Netrokona",
+          "map_query": "private clinic diagnostic center near Netrokona Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Netrokona+Sadar+Bangladesh"
+        }
+      ]
+    },
+    {
+      "division": "Mymensingh",
+      "district": "Sherpur",
+      "government": [
+        {
+          "name": "Sherpur District Hospital",
+          "type": "Government",
+          "location": "Sherpur Sadar, Sherpur",
+          "phone": "999 / 16263 / 333",
+          "note": "Government district-level hospital. Use the map link for location and verify the current direct desk number locally.",
+          "map_query": "Sherpur District Hospital Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Sherpur+District+Hospital+Bangladesh"
+        }
+      ],
+      "private": [
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private hospitals in this district. Confirm direct phone, license and emergency service before travel.",
+          "name": "Private hospital near Sherpur Sadar",
+          "location": "Sherpur Sadar, Sherpur",
+          "map_query": "private hospital near Sherpur Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+hospital+near+Sherpur+Sadar+Bangladesh"
+        },
+        {
+          "type": "Private",
+          "phone": "999 / 16263 / 333",
+          "note": "Google Maps live results for real private clinics/diagnostic centers in this district. Confirm services before travel.",
+          "name": "Private clinic or diagnostic center near Sherpur Sadar",
+          "location": "Sherpur Sadar, Sherpur",
+          "map_query": "private clinic diagnostic center near Sherpur Sadar Bangladesh",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=private+clinic+diagnostic+center+near+Sherpur+Sadar+Bangladesh"
+        }
+      ]
+    }
+  ]
+}

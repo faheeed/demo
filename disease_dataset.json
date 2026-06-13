@@ -1,0 +1,222 @@
+[
+  {
+    "id": "common_cold",
+    "disease_bn": "সাধারণ সর্দি",
+    "disease_en": "Common cold",
+    "description": "সাধারণত ভাইরাসজনিত নাক-গলা সংক্রমণ, যা বেশিরভাগ ক্ষেত্রে কয়েক দিনের মধ্যে কমে যায়।",
+    "symptoms": ["runny_nose", "sneezing", "cough", "sore_throat", "mild_fever", "headache", "fatigue"],
+    "symptom_weights": {"runny_nose": 1.3, "sneezing": 1.2, "cough": 1.0, "sore_throat": 1.0, "mild_fever": 0.8, "headache": 0.6, "fatigue": 0.6},
+    "next_steps": ["পর্যাপ্ত বিশ্রাম নিন এবং পানি/তরল খাবার বেশি নিন।", "লবণ-পানিতে গার্গল ও ভাপ নেওয়া আরাম দিতে পারে।", "লক্ষণ ৭ দিনের বেশি থাকলে বা জ্বর বাড়লে চিকিৎসকের পরামর্শ নিন।"],
+    "first_aid": ["কুসুম গরম পানি/তরল খাবার বেশি নিন।", "লবণ-পানিতে গার্গল করুন এবং ভাপ নিতে পারেন।", "জ্বর থাকলে তাপমাত্রা মাপুন এবং বিশ্রাম নিন।"]
+  },
+  {
+    "id": "influenza",
+    "disease_bn": "ইনফ্লুয়েঞ্জা/ফ্লু",
+    "disease_en": "Influenza",
+    "description": "হঠাৎ জ্বর, শরীর ব্যথা ও কাশির সাথে শুরু হওয়া ভাইরাসজনিত অসুস্থতা।",
+    "symptoms": ["high_fever", "cough", "body_ache", "headache", "fatigue", "chills", "sore_throat"],
+    "symptom_weights": {"high_fever": 1.4, "body_ache": 1.4, "chills": 1.1, "cough": 1.0, "fatigue": 1.0, "headache": 0.8, "sore_throat": 0.7},
+    "next_steps": ["বিশ্রাম নিন এবং পানিশূন্যতা এড়াতে তরল পান করুন।", "বয়স্ক, গর্ভবতী বা দীর্ঘমেয়াদি রোগ থাকলে দ্রুত চিকিৎসকের পরামর্শ নিন।", "শ্বাসকষ্ট বা বুক ব্যথা হলে জরুরি সেবা নিন।"],
+    "first_aid": ["জ্বর মাপুন এবং বিশ্রাম নিন।", "পানি, স্যুপ, ওরস্যালাইন বা তরল খাবার নিন।", "মাস্ক ব্যবহার করুন এবং অন্যদের থেকে দূরে থাকুন।"]
+  },
+  {
+    "id": "dengue",
+    "disease_bn": "ডেঙ্গু",
+    "disease_en": "Dengue fever",
+    "description": "মশাবাহিত ভাইরাসজনিত জ্বর, যেখানে তীব্র শরীর ব্যথা ও রক্তক্ষরণের ঝুঁকি থাকতে পারে।",
+    "symptoms": ["high_fever", "severe_headache", "eye_pain", "joint_pain", "body_ache", "rash", "nausea", "bleeding"],
+    "symptom_weights": {"high_fever": 1.5, "eye_pain": 1.4, "joint_pain": 1.3, "rash": 1.2, "bleeding": 1.8, "severe_headache": 1.2, "body_ache": 1.0, "nausea": 0.7},
+    "next_steps": ["CBC/প্লেটলেট ও ডেঙ্গু NS1/IgM পরীক্ষার বিষয়ে চিকিৎসকের সাথে কথা বলুন।", "পানি, ওরস্যালাইন ও তরল খাবার নিন।", "Aspirin/Ibuprofen জাতীয় ওষুধ এড়িয়ে চলুন, চিকিৎসকের পরামর্শ ছাড়া ব্যথানাশক খাবেন না।"],
+    "first_aid": ["প্রচুর পানি, ওরস্যালাইন ও তরল খাবার নিন।", "জ্বর ও প্রস্রাবের পরিমাণ পর্যবেক্ষণ করুন।", "Aspirin/Ibuprofen এড়িয়ে চলুন এবং রক্তক্ষরণ হলে জরুরি সেবা নিন।"]
+  },
+  {
+    "id": "malaria",
+    "disease_bn": "ম্যালেরিয়া",
+    "disease_en": "Malaria",
+    "description": "মশাবাহিত পরজীবী সংক্রমণ, জ্বর-ঠান্ডা-কাঁপুনি চক্রাকারে দেখা দিতে পারে।",
+    "symptoms": ["high_fever", "chills", "sweating", "headache", "nausea", "vomiting", "fatigue"],
+    "symptom_weights": {"high_fever": 1.5, "chills": 1.5, "sweating": 1.2, "vomiting": 0.8, "headache": 0.8, "nausea": 0.7, "fatigue": 0.7},
+    "next_steps": ["ম্যালেরিয়া প্রবণ এলাকায় থাকলে দ্রুত রক্ত পরীক্ষা করুন।", "জ্বরের সময় পানি ও তরল খাবার নিন।", "চিকিৎসকের প্রেসক্রিপশন ছাড়া অ্যান্টিম্যালেরিয়াল শুরু করবেন না।"],
+    "first_aid": ["কাঁপুনি/জ্বরের সময় শরীর ঢেকে রাখুন এবং তাপমাত্রা মাপুন।", "পানি ও ওরস্যালাইন নিন।", "মশারি ব্যবহার করুন এবং দ্রুত রক্ত পরীক্ষার ব্যবস্থা করুন।"]
+  },
+  {
+    "id": "covid_19",
+    "disease_bn": "কোভিড-১৯",
+    "disease_en": "COVID-19",
+    "description": "শ্বাসতন্ত্রের ভাইরাসজনিত সংক্রমণ, হালকা সর্দি থেকে গুরুতর শ্বাসকষ্ট পর্যন্ত হতে পারে।",
+    "symptoms": ["fever", "dry_cough", "loss_of_smell", "loss_of_taste", "shortness_of_breath", "fatigue", "sore_throat"],
+    "symptom_weights": {"loss_of_smell": 1.6, "loss_of_taste": 1.6, "shortness_of_breath": 1.5, "dry_cough": 1.2, "fever": 1.0, "fatigue": 0.8, "sore_throat": 0.6},
+    "next_steps": ["অন্যদের থেকে দূরে থাকুন এবং মাস্ক ব্যবহার করুন।", "টেস্টের প্রয়োজন আছে কিনা স্থানীয় নির্দেশনা/চিকিৎসকের পরামর্শ নিন।", "শ্বাসকষ্ট, অক্সিজেন কমে যাওয়া বা বুক ব্যথা হলে জরুরি সেবা নিন।"],
+    "first_aid": ["মাস্ক ব্যবহার করুন এবং আলাদা ঘরে থাকুন।", "পানি/তরল খাবার নিন এবং জ্বর পর্যবেক্ষণ করুন।", "অক্সিমিটার থাকলে SpO2 মাপুন; কমে গেলে জরুরি সেবা নিন।"]
+  },
+  {
+    "id": "pneumonia",
+    "disease_bn": "নিউমোনিয়া",
+    "disease_en": "Pneumonia",
+    "description": "ফুসফুসের সংক্রমণ, যেখানে কাশি, জ্বর, কফ ও শ্বাসকষ্ট দেখা দিতে পারে।",
+    "symptoms": ["high_fever", "productive_cough", "chest_pain", "shortness_of_breath", "fatigue", "chills", "rapid_breathing"],
+    "symptom_weights": {"productive_cough": 1.4, "shortness_of_breath": 1.6, "chest_pain": 1.3, "rapid_breathing": 1.4, "high_fever": 1.1, "chills": 0.8, "fatigue": 0.6},
+    "next_steps": ["দ্রুত চিকিৎসকের পরামর্শ নিন, বিশেষত শিশু/বয়স্কদের ক্ষেত্রে।", "জ্বর ও শ্বাসের হার পর্যবেক্ষণ করুন।", "শ্বাসকষ্ট বা ঠোঁট নীলচে হলে জরুরি বিভাগে যান।"],
+    "first_aid": ["রোগীকে বসা বা আধা-বসা অবস্থায় বিশ্রাম দিন।", "শ্বাসের হার, জ্বর ও ঠোঁট নীলচে হচ্ছে কিনা দেখুন।", "পানি অল্প অল্প করে দিন, কিন্তু শ্বাসকষ্ট বাড়লে জরুরি সেবা নিন।"]
+  },
+  {
+    "id": "asthma",
+    "disease_bn": "অ্যাজমা",
+    "disease_en": "Asthma attack",
+    "description": "শ্বাসনালীর সংকোচনজনিত সমস্যা, যেখানে শোঁ-শোঁ শব্দ, কাশি ও শ্বাসকষ্ট বাড়তে পারে।",
+    "symptoms": ["wheezing", "shortness_of_breath", "chest_tightness", "cough", "night_cough"],
+    "symptom_weights": {"wheezing": 1.8, "shortness_of_breath": 1.6, "chest_tightness": 1.3, "night_cough": 1.2, "cough": 0.7},
+    "next_steps": ["আগে থেকে ইনহেলার থাকলে চিকিৎসকের নির্দেশনা অনুযায়ী ব্যবহার করুন।", "ধুলো, ধোঁয়া, ঠান্ডা বাতাস ও অ্যালার্জেন এড়িয়ে চলুন।", "কথা বলতে কষ্ট বা ইনহেলারে আরাম না হলে জরুরি সেবা নিন।"],
+    "first_aid": ["রোগীকে সোজা বসান এবং আঁটসাঁট কাপড় ঢিলা করুন।", "প্রেসক্রাইব করা রিলিভার ইনহেলার থাকলে নির্দেশনা অনুযায়ী ব্যবহার করুন।", "ধোঁয়া/ধুলো থেকে দূরে নিন; কথা বলতে কষ্ট হলে জরুরি সেবা নিন।"]
+  },
+  {
+    "id": "gastritis",
+    "disease_bn": "গ্যাস্ট্রাইটিস/অম্বল",
+    "disease_en": "Gastritis or acidity",
+    "description": "পাকস্থলীর প্রদাহ বা অতিরিক্ত অ্যাসিডিটির কারণে বুকজ্বালা, পেট ব্যথা ও বমিভাব হতে পারে।",
+    "symptoms": ["upper_abdominal_pain", "heartburn", "nausea", "vomiting", "bloating", "loss_of_appetite"],
+    "symptom_weights": {"heartburn": 1.5, "upper_abdominal_pain": 1.4, "bloating": 1.0, "nausea": 0.8, "vomiting": 0.7, "loss_of_appetite": 0.7},
+    "next_steps": ["ঝাল, তেলযুক্ত খাবার, ধূমপান ও অতিরিক্ত চা-কফি এড়িয়ে চলুন।", "অল্প অল্প করে খাবার খান এবং খাওয়ার পর সঙ্গে সঙ্গে শুয়ে পড়বেন না।", "কালো পায়খানা, রক্তবমি বা তীব্র ব্যথা হলে জরুরি সেবা নিন।"],
+    "first_aid": ["ঝাল/তেলযুক্ত খাবার বন্ধ রেখে অল্প অল্প নরম খাবার খান।", "খাওয়ার পর অন্তত ২-৩ ঘণ্টা শুয়ে পড়বেন না।", "রক্তবমি, কালো পায়খানা বা তীব্র ব্যথা হলে জরুরি সেবা নিন।"]
+  },
+  {
+    "id": "diarrhea",
+    "disease_bn": "ডায়রিয়া/গ্যাস্ট্রোএন্টেরাইটিস",
+    "disease_en": "Diarrhea or gastroenteritis",
+    "description": "আন্ত্রিক সংক্রমণ বা খাবারের সমস্যায় পাতলা পায়খানা, বমি ও পেট ব্যথা হতে পারে।",
+    "symptoms": ["diarrhea", "abdominal_cramp", "vomiting", "nausea", "fever", "dehydration", "weakness"],
+    "symptom_weights": {"diarrhea": 1.8, "dehydration": 1.5, "abdominal_cramp": 1.2, "vomiting": 1.0, "nausea": 0.7, "fever": 0.7, "weakness": 0.6},
+    "next_steps": ["প্রতিবার পাতলা পায়খানার পর ওরস্যালাইন/তরল পান করুন।", "শিশু, বয়স্ক বা গর্ভবতী হলে দ্রুত চিকিৎসকের পরামর্শ নিন।", "রক্ত মেশানো পায়খানা, প্রস্রাব কমে যাওয়া বা অতিরিক্ত দুর্বলতা হলে জরুরি সেবা নিন।"],
+    "first_aid": ["প্রতিবার পাতলা পায়খানার পর ওরস্যালাইন পান করুন।", "অল্প অল্প করে পানি/ভাতের মাড়/স্যুপ দিন।", "প্রস্রাব কমে গেলে, চোখ বসে গেলে বা রক্ত থাকলে জরুরি সেবা নিন।"]
+  },
+  {
+    "id": "uti",
+    "disease_bn": "মূত্রনালীর সংক্রমণ",
+    "disease_en": "Urinary tract infection",
+    "description": "মূত্রনালীর ব্যাকটেরিয়াল সংক্রমণে প্রস্রাবে জ্বালা, ঘন ঘন প্রস্রাব ও তলপেট ব্যথা হতে পারে।",
+    "symptoms": ["burning_urination", "frequent_urination", "lower_abdominal_pain", "fever", "back_pain", "cloudy_urine"],
+    "symptom_weights": {"burning_urination": 1.8, "frequent_urination": 1.5, "cloudy_urine": 1.2, "lower_abdominal_pain": 1.0, "back_pain": 1.0, "fever": 0.8},
+    "next_steps": ["পানি পান বাড়ান এবং প্রস্রাব চেপে রাখবেন না।", "প্রস্রাব পরীক্ষা ও চিকিৎসার জন্য ডাক্তার দেখান।", "জ্বর, কোমর ব্যথা বা গর্ভাবস্থা থাকলে দ্রুত চিকিৎসা নিন।"],
+    "first_aid": ["পানি পান বাড়ান এবং প্রস্রাব চেপে রাখবেন না।", "ক্যাফেইন/ঝাল খাবার সাময়িকভাবে কমান।", "জ্বর, কোমর ব্যথা বা গর্ভাবস্থা থাকলে দ্রুত ডাক্তার দেখান।"]
+  },
+  {
+    "id": "migraine",
+    "disease_bn": "মাইগ্রেন",
+    "disease_en": "Migraine",
+    "description": "প্রায়ই একপাশে তীব্র মাথাব্যথা, আলো/শব্দে অস্বস্তি ও বমিভাবসহ দেখা যায়।",
+    "symptoms": ["severe_headache", "one_sided_headache", "nausea", "vomiting", "light_sensitivity", "sound_sensitivity", "visual_aura"],
+    "symptom_weights": {"one_sided_headache": 1.5, "light_sensitivity": 1.4, "sound_sensitivity": 1.2, "visual_aura": 1.2, "severe_headache": 1.1, "nausea": 0.8, "vomiting": 0.7},
+    "next_steps": ["অন্ধকার, শান্ত ঘরে বিশ্রাম নিন।", "ঘুমের অভাব, নির্দিষ্ট খাবার বা স্ট্রেস ট্রিগার কিনা লক্ষ্য করুন।", "হঠাৎ জীবনের সবচেয়ে তীব্র মাথাব্যথা হলে জরুরি সেবা নিন।"],
+    "first_aid": ["অন্ধকার, শান্ত ঘরে বিশ্রাম নিন।", "পানি পান করুন এবং স্ক্রিন/তীব্র আলো এড়িয়ে চলুন।", "হঠাৎ সবচেয়ে তীব্র মাথাব্যথা বা দুর্বলতা হলে জরুরি সেবা নিন।"]
+  },
+  {
+    "id": "allergic_rhinitis",
+    "disease_bn": "অ্যালার্জিক রাইনাইটিস",
+    "disease_en": "Allergic rhinitis",
+    "description": "ধুলো, ফুলের রেণু বা অ্যালার্জেনে নাক দিয়ে পানি পড়া, হাঁচি ও চোখ চুলকানি হতে পারে।",
+    "symptoms": ["sneezing", "runny_nose", "itchy_eyes", "nasal_congestion", "watery_eyes", "itchy_nose"],
+    "symptom_weights": {"sneezing": 1.5, "itchy_eyes": 1.3, "runny_nose": 1.2, "nasal_congestion": 1.0, "watery_eyes": 1.0, "itchy_nose": 1.2},
+    "next_steps": ["ধুলো, ধোঁয়া ও পরিচিত অ্যালার্জেন এড়িয়ে চলুন।", "ঘর পরিষ্কার রাখুন এবং বাইরে গেলে মাস্ক ব্যবহার করতে পারেন।", "শ্বাসকষ্ট বা বারবার সাইনাস ইনফেকশন হলে চিকিৎসকের পরামর্শ নিন।"],
+    "first_aid": ["ধুলো/ধোঁয়া থেকে দূরে থাকুন এবং মাস্ক ব্যবহার করুন।", "নাক বন্ধ থাকলে স্যালাইন নাসাল স্প্রে বা ভাপ নিতে পারেন।", "চোখ চুলকালে চোখ ঘষবেন না; পরিষ্কার পানি দিয়ে ধুতে পারেন।"]
+  },
+  {
+    "id": "typhoid",
+    "disease_bn": "টাইফয়েড জ্বর",
+    "disease_en": "Typhoid fever",
+    "description": "দূষিত খাবার বা পানির মাধ্যমে ছড়ানো ব্যাকটেরিয়াল সংক্রমণ, যেখানে দীর্ঘস্থায়ী জ্বর ও পেটের সমস্যা হতে পারে।",
+    "symptoms": ["persistent_fever", "headache", "abdominal_pain", "loss_of_appetite", "diarrhea", "constipation", "weakness"],
+    "symptom_weights": {"persistent_fever": 1.8, "abdominal_pain": 1.2, "loss_of_appetite": 1.0, "headache": 0.9, "diarrhea": 0.8, "constipation": 0.8, "weakness": 0.8},
+    "next_steps": ["৩ দিনের বেশি জ্বর থাকলে চিকিৎসকের পরামর্শে CBC/রক্ত কালচার/টাইফয়েড পরীক্ষা করুন।", "সিদ্ধ পানি, নরম খাবার ও পর্যাপ্ত তরল নিন।", "চিকিৎসকের প্রেসক্রিপশন ছাড়া অ্যান্টিবায়োটিক শুরু করবেন না।"],
+    "first_aid": ["পানি ফুটিয়ে ঠান্ডা করে পান করুন।", "ওরস্যালাইন/তরল খাবার দিয়ে পানিশূন্যতা এড়ান।", "জ্বর বেশি হলে কুসুম গরম পানিতে শরীর মুছে দিন।"]
+  },
+  {
+    "id": "chikungunya",
+    "disease_bn": "চিকুনগুনিয়া",
+    "disease_en": "Chikungunya",
+    "description": "মশাবাহিত ভাইরাসজনিত জ্বর, যেখানে তীব্র গাঁটের ব্যথা অনেক সময় দীর্ঘদিন থাকতে পারে।",
+    "symptoms": ["high_fever", "joint_pain", "body_ache", "rash", "headache", "fatigue", "swollen_joints"],
+    "symptom_weights": {"joint_pain": 1.8, "swollen_joints": 1.4, "high_fever": 1.3, "rash": 1.0, "body_ache": 1.0, "headache": 0.7, "fatigue": 0.7},
+    "next_steps": ["ডেঙ্গুর সাথে মিল থাকায় জ্বরের শুরুতে চিকিৎসকের পরামর্শে পরীক্ষা করুন।", "বিশ্রাম নিন এবং পানি/ওরস্যালাইন পান করুন।", "ডেঙ্গু বাদ না দেওয়া পর্যন্ত Aspirin/Ibuprofen এড়িয়ে চলুন।"],
+    "first_aid": ["মশারি/মশা প্রতিরোধক ব্যবহার করুন।", "ব্যথাযুক্ত জয়েন্ট বিশ্রামে রাখুন।", "তরল খাবার ও ORS কাছে রাখুন।"]
+  },
+  {
+    "id": "measles",
+    "disease_bn": "হাম",
+    "disease_en": "Measles",
+    "description": "খুব সংক্রামক ভাইরাসজনিত রোগ, যেখানে জ্বর, কাশি, চোখ লাল ও শরীরে র‍্যাশ দেখা যায়।",
+    "symptoms": ["high_fever", "cough", "runny_nose", "red_eyes", "rash", "sore_throat", "fatigue"],
+    "symptom_weights": {"rash": 1.6, "red_eyes": 1.4, "high_fever": 1.2, "cough": 1.0, "runny_nose": 0.9, "sore_throat": 0.6, "fatigue": 0.6},
+    "next_steps": ["অন্যদের থেকে আলাদা থাকুন, বিশেষত শিশু/গর্ভবতী/টিকা না নেওয়া ব্যক্তিদের থেকে।", "শিশু হলে দ্রুত শিশু বিশেষজ্ঞের পরামর্শ নিন।", "চোখে সমস্যা, শ্বাসকষ্ট বা খাওয়া কমে গেলে জরুরি চিকিৎসা নিন।"],
+    "first_aid": ["পর্যাপ্ত তরল ও নরম খাবার দিন।", "চোখ পরিষ্কার রাখতে পরিষ্কার ভেজা কাপড় ব্যবহার করুন।", "আলোতে অস্বস্তি হলে ঘর নরম আলোতে রাখুন।"]
+  },
+  {
+    "id": "hepatitis_a",
+    "disease_bn": "হেপাটাইটিস এ/জন্ডিস",
+    "disease_en": "Hepatitis A or jaundice",
+    "description": "দূষিত খাবার/পানির মাধ্যমে ছড়ানো লিভারের ভাইরাসজনিত সংক্রমণ, যেখানে চোখ-চামড়া হলুদ হতে পারে।",
+    "symptoms": ["fever", "fatigue", "loss_of_appetite", "nausea", "vomiting", "yellow_eyes", "dark_urine", "right_upper_abdominal_pain"],
+    "symptom_weights": {"yellow_eyes": 1.9, "dark_urine": 1.5, "right_upper_abdominal_pain": 1.2, "loss_of_appetite": 1.0, "fatigue": 0.9, "nausea": 0.8, "vomiting": 0.7, "fever": 0.5},
+    "next_steps": ["চোখ/চামড়া হলুদ হলে লিভার ফাংশন টেস্টের জন্য চিকিৎসকের কাছে যান।", "অ্যালকোহল ও অপ্রয়োজনীয় ওষুধ এড়িয়ে চলুন।", "খুব দুর্বলতা, ঘুম ঘুম ভাব বা রক্তক্ষরণ হলে জরুরি সেবা নিন।"],
+    "first_aid": ["বিশ্রাম নিন এবং নিরাপদ পানি পান করুন।", "তেলযুক্ত ভারী খাবার কমিয়ে সহজপাচ্য খাবার নিন।", "ব্যক্তিগত প্লেট/গ্লাস আলাদা রাখুন এবং হাত ধোয়া বজায় রাখুন।"]
+  },
+  {
+    "id": "sinusitis",
+    "disease_bn": "সাইনুসাইটিস",
+    "disease_en": "Sinusitis",
+    "description": "সাইনাসে প্রদাহ বা সংক্রমণে মুখমণ্ডলে চাপ, নাক বন্ধ ও ঘন সর্দি হতে পারে।",
+    "symptoms": ["nasal_congestion", "facial_pain", "headache", "thick_nasal_discharge", "fever", "cough", "loss_of_smell"],
+    "symptom_weights": {"facial_pain": 1.5, "thick_nasal_discharge": 1.4, "nasal_congestion": 1.2, "headache": 0.9, "loss_of_smell": 0.7, "cough": 0.6, "fever": 0.6},
+    "next_steps": ["ভাপ নেওয়া ও স্যালাইন নাকের ড্রপ/স্প্রে আরাম দিতে পারে।", "১০ দিনের বেশি থাকলে বা জ্বর/ব্যথা বাড়লে ডাক্তার দেখান।", "চোখ ফুলে যাওয়া, তীব্র মাথাব্যথা বা দৃষ্টি সমস্যা হলে জরুরি সেবা নিন।"],
+    "first_aid": ["ভাপ নিন এবং পানি পান বাড়ান।", "ধুলো/ধোঁয়া এড়িয়ে চলুন।", "মাথা একটু উঁচু করে বিশ্রাম নিন।"]
+  },
+  {
+    "id": "tonsillitis",
+    "disease_bn": "টনসিলাইটিস",
+    "disease_en": "Tonsillitis",
+    "description": "টনসিলের প্রদাহে গলা ব্যথা, জ্বর ও গিলতে কষ্ট হতে পারে।",
+    "symptoms": ["sore_throat", "fever", "swollen_tonsils", "painful_swallowing", "headache", "bad_breath", "neck_swelling"],
+    "symptom_weights": {"sore_throat": 1.5, "swollen_tonsils": 1.5, "painful_swallowing": 1.3, "fever": 0.9, "neck_swelling": 0.9, "bad_breath": 0.6, "headache": 0.5},
+    "next_steps": ["লবণ-পানিতে গার্গল করুন এবং কুসুম গরম তরল নিন।", "গিলতে না পারা, শ্বাসকষ্ট বা পুঁজ দেখা গেলে চিকিৎসকের পরামর্শ নিন।", "বারবার টনসিল হলে ENT বিশেষজ্ঞ দেখান।"],
+    "first_aid": ["কুসুম গরম লবণ-পানিতে গার্গল করুন।", "ঠান্ডা/ঝাল খাবার এড়িয়ে নরম খাবার নিন।", "পর্যাপ্ত তরল পান করুন।"]
+  },
+  {
+    "id": "appendicitis",
+    "disease_bn": "অ্যাপেন্ডিসাইটিস",
+    "disease_en": "Appendicitis",
+    "description": "অ্যাপেন্ডিক্সে প্রদাহ, যেখানে পেটের ডান নিচে ব্যথা বাড়তে পারে এবং জরুরি চিকিৎসা লাগতে পারে।",
+    "symptoms": ["right_lower_abdominal_pain", "abdominal_pain", "nausea", "vomiting", "fever", "loss_of_appetite", "pain_moving"],
+    "symptom_weights": {"right_lower_abdominal_pain": 1.9, "pain_moving": 1.5, "loss_of_appetite": 1.0, "nausea": 0.9, "vomiting": 0.8, "fever": 0.7, "abdominal_pain": 0.7},
+    "next_steps": ["ডান তলপেটে ব্যথা বাড়লে দ্রুত জরুরি বিভাগ/সার্জনের কাছে যান।", "ব্যথানাশক বা জোলাপ খেয়ে ব্যথা ঢাকবেন না।", "অপারেশন লাগতে পারে, তাই দেরি করবেন না।"],
+    "first_aid": ["খাবার/পানি আপাতত কম নিন যদি জরুরি বিভাগে যেতে হয়।", "পেটে গরম সেঁক বা চাপ দেবেন না।", "দ্রুত হাসপাতালে যাওয়ার ব্যবস্থা করুন।"]
+  },
+  {
+    "id": "food_poisoning",
+    "disease_bn": "ফুড পয়জনিং",
+    "disease_en": "Food poisoning",
+    "description": "দূষিত খাবার খাওয়ার পর বমি, পেট মোচড় ও পাতলা পায়খানা দ্রুত শুরু হতে পারে।",
+    "symptoms": ["vomiting", "diarrhea", "abdominal_cramp", "nausea", "fever", "weakness", "dehydration"],
+    "symptom_weights": {"vomiting": 1.5, "diarrhea": 1.4, "abdominal_cramp": 1.2, "nausea": 1.0, "dehydration": 1.0, "fever": 0.6, "weakness": 0.6},
+    "next_steps": ["ওরস্যালাইন, নিরাপদ পানি ও তরল খাবার নিন।", "রক্ত মেশানো পায়খানা, উচ্চ জ্বর বা পানিশূন্যতা হলে চিকিৎসা নিন।", "একই খাবার খাওয়া অন্যদেরও অসুস্থতা আছে কিনা খেয়াল করুন।"],
+    "first_aid": ["প্রতিবার বমি/পাতলা পায়খানার পর অল্প অল্প ORS পান করুন।", "ভাজা/তেলযুক্ত খাবার বন্ধ রাখুন।", "শিশু/বয়স্ক হলে দ্রুত চিকিৎসকের পরামর্শ নিন।"]
+  },
+  {
+    "id": "hypertension_symptoms",
+    "disease_bn": "উচ্চ রক্তচাপজনিত উপসর্গ",
+    "disease_en": "Hypertension symptoms",
+    "description": "রক্তচাপ বেশি হলে মাথাব্যথা, মাথা ঘোরা, বুক ধড়ফড় বা ঝাপসা দেখা হতে পারে; অনেক সময় কোনো লক্ষণও থাকে না।",
+    "symptoms": ["headache", "dizziness", "blurred_vision", "chest_pain", "palpitations", "shortness_of_breath", "nosebleed"],
+    "symptom_weights": {"dizziness": 1.2, "blurred_vision": 1.2, "palpitations": 1.1, "headache": 1.0, "chest_pain": 1.5, "shortness_of_breath": 1.4, "nosebleed": 0.9},
+    "next_steps": ["রক্তচাপ মাপুন এবং রিডিং লিখে রাখুন।", "১৮০/১২০ বা তার বেশি, বুক ব্যথা/শ্বাসকষ্ট/দৃষ্টি সমস্যা থাকলে জরুরি সেবা নিন।", "নিয়মিত উচ্চ রক্তচাপ থাকলে চিকিৎসকের ফলোআপ করুন।"],
+    "first_aid": ["শান্ত হয়ে বসুন, ৫ মিনিট পর আবার BP মাপুন।", "অতিরিক্ত লবণ/ক্যাফেইন আপাতত এড়িয়ে চলুন।", "আগের প্রেসক্রাইব করা BP ওষুধ থাকলে নির্দেশনা অনুযায়ী নিন।"]
+  },
+  {
+    "id": "diabetes_high_sugar",
+    "disease_bn": "ডায়াবেটিস/রক্তে শর্করা বেশি",
+    "disease_en": "Diabetes or high blood sugar",
+    "description": "রক্তে শর্করা বেশি থাকলে অতিরিক্ত পিপাসা, ঘন ঘন প্রস্রাব, দুর্বলতা ও ঝাপসা দেখা হতে পারে।",
+    "symptoms": ["excessive_thirst", "frequent_urination", "fatigue", "blurred_vision", "weight_loss", "increased_hunger", "slow_wound_healing"],
+    "symptom_weights": {"excessive_thirst": 1.5, "frequent_urination": 1.5, "blurred_vision": 1.1, "weight_loss": 1.1, "increased_hunger": 1.0, "slow_wound_healing": 1.1, "fatigue": 0.8},
+    "next_steps": ["গ্লুকোমিটার থাকলে রক্তে শর্করা মাপুন।", "বারবার এমন লক্ষণ হলে FBS/RBS/HbA1c পরীক্ষার জন্য চিকিৎসকের কাছে যান।", "বমি, পেট ব্যথা, খুব দুর্বলতা বা অচেতনতা হলে জরুরি সেবা নিন।"],
+    "first_aid": ["পানি পান করুন এবং অতিরিক্ত মিষ্টি খাবার/পানীয় এড়িয়ে চলুন।", "ডায়াবেটিসের ওষুধ আগে থেকে থাকলে নির্দেশনা অনুযায়ী নিন।", "রক্তে শর্করার রিডিং লিখে রাখুন।"]
+  }
+]

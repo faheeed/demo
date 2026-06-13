@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>বাংলা মেডিকেল AI চ্যাটবট</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <main class="app-shell">
+        <aside class="sidebar" aria-label="Chat history">
+            <div class="brand">
+                <span class="brand-mark">+</span>
+                <div>
+                    <h1>মেডিকেল AI</h1>
+                    <p>Offline Bengali Triage</p>
+                </div>
+            </div>
+            <button id="newChat" class="secondary-button">নতুন চ্যাট</button>
+            <nav class="feature-nav" aria-label="App tools">
+                <button type="button" class="feature-tab active" data-feature-target="chatFeature">AI Chatbot</button>
+                <button type="button" class="feature-tab" data-feature-target="hospitalFeature">Hospital Finder</button>
+                <button type="button" class="feature-tab" data-feature-target="medicineFeature">Medicine Guide</button>
+            </nav>
+            <div class="history-title">চ্যাট ইতিহাস</div>
+            <button id="clearHistory" class="ghost-button">সব ইতিহাস মুছুন</button>
+            <div id="historyList" class="history-list"></div>
+        </aside>
+
+        <section id="chatFeature" class="feature-panel chat-panel is-active">
+            <header class="topbar">
+                <div>
+                    <h2>বাংলায় বা English-এ আপনার লক্ষণ লিখুন</h2>
+                    <p>সম্ভাব্য রোগ, মিল পাওয়া লক্ষণ, করণীয় এবং জরুরি সতর্কতা দেখুন।</p>
+                </div>
+                <span class="offline-pill">Offline</span>
+            </header>
+
+            <div id="chatMessages" class="chat-messages" aria-live="polite">
+                <article class="message bot">
+                    <div class="avatar">AI</div>
+                    <div class="bubble">
+                        <p>স্বাগতম। আপনার লক্ষণ লিখুন, যেমন: “আমার জ্বর, কাশি ও গলা ব্যথা আছে” অথবা “fever, cough and headache”.</p>
+                    </div>
+                </article>
+            </div>
+
+            <form id="chatForm" class="composer">
+                <textarea id="messageInput" rows="1" placeholder="আপনার লক্ষণ লিখুন..." required></textarea>
+                <button type="submit">পাঠান</button>
+            </form>
+        </section>
+
+        <section id="hospitalFeature" class="feature-panel tool-panel">
+            <header class="topbar">
+                <div>
+                    <h2>Hospital Finder</h2>
+                    <p>জেলা নির্বাচন করে সরকারি ও বেসরকারি চিকিৎসা সহায়তার তথ্য দেখুন।</p>
+                </div>
+                <span class="offline-pill">Offline</span>
+            </header>
+
+            <div class="tool-content">
+                <div class="tool-card">
+                    <label for="districtSelect">জেলা নির্বাচন করুন</label>
+                    <select id="districtSelect"></select>
+                    <div id="hospitalResults" class="directory-results"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="medicineFeature" class="feature-panel tool-panel">
+            <header class="topbar">
+                <div>
+                    <h2>Medicine Guide</h2>
+                    <p>ওষুধের নাম লিখে সাধারণ ব্যবহার, সতর্কতা ও প্রেসক্রিপশন প্রয়োজন কিনা দেখুন।</p>
+                </div>
+                <span class="offline-pill">200 meds</span>
+            </header>
+
+            <div class="tool-content">
+                <form id="medicineForm" class="tool-card search-card">
+                    <label for="medicineInput">Medicine name</label>
+                    <div class="search-row">
+                        <input id="medicineInput" type="search" placeholder="যেমন Napa, Paracetamol, Omeprazole..." autocomplete="off">
+                        <button type="submit">Search</button>
+                    </div>
+                    <div id="medicineResults" class="directory-results"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+    <script src="/script.js"></script>
+</body>
+</html>
